@@ -4,5 +4,8 @@
   },
   "0.5.0": {
     "en": "First public release of app"
+  },
+  "0.5.1": {
+    "en": "Added source and support URL"
   }
 }
