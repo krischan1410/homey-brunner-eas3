@@ -35,5 +35,7 @@
         "name": "Christian Krone"
       }
     ]
-  }
+  },
+  "source": "https://github.com/krischan1410/homey-brunner-eas3",
+  "support": "https://github.com/krischan1410/homey-brunner-eas3/issues"
 }
