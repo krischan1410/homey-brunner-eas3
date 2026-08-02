@@ -1,0 +1,396 @@
+{
+  "_comment": "This file is generated. Please edit .homeycompose/app.json instead.",
+  "id": "com.brunner.eas3",
+  "version": "0.4.0",
+  "compatibility": ">=12.5.0",
+  "sdk": 3,
+  "runtime": "nodejs",
+  "platforms": [
+    "local"
+  ],
+  "name": {
+    "en": "Brunner EAS3",
+    "de": "Brunner EAS3"
+  },
+  "description": {
+    "en": "Bavarian passion.",
+    "de": "Heizen auf bayerisch."
+  },
+  "category": [
+    "climate"
+  ],
+  "permissions": [],
+  "brandColor": "#ef4e38",
+  "images": {
+    "small": "/assets/images/small.png",
+    "large": "/assets/images/large.png",
+    "xlarge": "/assets/images/xlarge.png"
+  },
+  "author": {
+    "name": "Christian Krone",
+    "email": "christian.krone@me.com"
+  },
+  "contributors": {
+    "developers": [
+      {
+        "name": "Christian Krone"
+      }
+    ]
+  },
+  "esm": true,
+  "flow": {
+    "triggers": [
+      {
+        "id": "refill_hint_on",
+        "title": {
+          "en": "Refill hint activated",
+          "de": "Nachfüllhinweis wurde aktiviert"
+        },
+        "highlight": true,
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=eas-3"
+          }
+        ]
+      },
+      {
+        "id": "refill_hint_off",
+        "title": {
+          "en": "Refill hint deactivated",
+          "de": "Nachfüllhinweis wurde deaktiviert"
+        },
+        "highlight": true,
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=eas-3"
+          }
+        ]
+      },
+      {
+        "id": "door_opened",
+        "title": {
+          "en": "Door opened",
+          "de": "Tür wurde geöffnet"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=eas-3"
+          }
+        ]
+      },
+      {
+        "id": "door_closed",
+        "title": {
+          "en": "Door closed",
+          "de": "Tür wurde geschlossen"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=eas-3"
+          }
+        ]
+      },
+      {
+        "id": "burn_off_stage_changed",
+        "title": {
+          "en": "Burn-off stage updated",
+          "de": "Abbrandphase aktualisiert"
+        },
+        "tokens": [
+          {
+            "name": "burn_off_stage",
+            "type": "string",
+            "title": {
+              "en": "Burn-off stage",
+              "de": "Abbrandphase"
+            },
+            "example": {
+              "en": "Off",
+              "de": "Aus"
+            }
+          }
+        ],
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=eas-3"
+          }
+        ]
+      },
+      {
+        "id": "burn_off_stage_set",
+        "title": {
+          "en": "Burn-off stage set",
+          "de": "Abbrandphase gesetzt"
+        },
+        "titleFormatted": {
+          "en": "Burn-off stage set to [[stages]]",
+          "de": "Abbrandphase gesetzt auf [[stages]]"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=eas-3"
+          },
+          {
+            "title": {
+              "en": "Burn-off stage",
+              "de": "Abbrandphase"
+            },
+            "name": "stages",
+            "type": "multiselect",
+            "conjunction": "or",
+            "values": [
+              {
+                "id": "door_open",
+                "title": {
+                  "en": "Door open",
+                  "de": "Tür offen"
+                }
+              },
+              {
+                "id": "stage_1",
+                "title": {
+                  "en": "Lighting",
+                  "de": "Anheizen"
+                }
+              },
+              {
+                "id": "stage_2",
+                "title": {
+                  "en": "Burning",
+                  "de": "Abbrand"
+                }
+              },
+              {
+                "id": "embers",
+                "title": {
+                  "en": "Embers",
+                  "de": "Gluterhaltung"
+                }
+              },
+              {
+                "id": "end",
+                "title": {
+                  "en": "END",
+                  "de": "Beendet"
+                }
+              },
+              {
+                "id": "glow",
+                "title": {
+                  "en": "Glow",
+                  "de": "Glut"
+                }
+              },
+              {
+                "id": "rest",
+                "title": {
+                  "en": "Rest",
+                  "de": "Ruhephase"
+                }
+              },
+              {
+                "id": "off",
+                "title": {
+                  "en": "Off",
+                  "de": "Aus"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "drivers": [
+    {
+      "name": {
+        "en": "EAS 3 Combustion Control",
+        "de": "EAS 3 Abbrandsteuerung"
+      },
+      "class": "sensor",
+      "capabilities": [
+        "measure_temperature",
+        "refill_hint",
+        "burn_off_stage",
+        "door_open"
+      ],
+      "capabilityOptions": {
+        "measure_temperature": {
+          "min": 0,
+          "max": 1100,
+          "decimals": 0
+        }
+      },
+      "platforms": [
+        "local"
+      ],
+      "connectivity": [
+        "lan"
+      ],
+      "images": {
+        "small": "/drivers/eas-3/assets/images/small.png",
+        "large": "/drivers/eas-3/assets/images/large.png",
+        "xlarge": "/drivers/eas-3/assets/images/xlarge.png"
+      },
+      "pair": [
+        {
+          "id": "list_devices",
+          "template": "list_devices",
+          "navigation": {
+            "next": "add_devices"
+          }
+        },
+        {
+          "id": "add_devices",
+          "template": "add_devices"
+        }
+      ],
+      "energy": {},
+      "id": "eas-3",
+      "settings": [
+        {
+          "id": "firmwareVersion",
+          "type": "label",
+          "label": {
+            "en": "Firmware Version",
+            "de": "Firmware-Version"
+          },
+          "value": "<unknown>"
+        },
+        {
+          "id": "ipAddress",
+          "type": "label",
+          "label": {
+            "en": "IP Address",
+            "de": "IP-Adresse"
+          },
+          "value": "<unknown>"
+        },
+        {
+          "id": "stoveType",
+          "type": "label",
+          "label": {
+            "en": "Stove Type",
+            "de": "Heiz-Einsatz"
+          },
+          "value": "<unknown>"
+        }
+      ]
+    }
+  ],
+  "capabilities": {
+    "burn_off_stage": {
+      "type": "enum",
+      "uiComponent": "sensor",
+      "title": {
+        "en": "Combustion Phase",
+        "de": "Abbrandphase"
+      },
+      "icon": "/assets/images/burn-off-stage.svg",
+      "getable": true,
+      "setable": false,
+      "values": [
+        {
+          "id": "door_open",
+          "title": {
+            "en": "Door open",
+            "de": "Tür offen"
+          }
+        },
+        {
+          "id": "stage_1",
+          "title": {
+            "en": "Lighting",
+            "de": "Anheizen"
+          }
+        },
+        {
+          "id": "stage_2",
+          "title": {
+            "en": "Burning",
+            "de": "Abbrand"
+          }
+        },
+        {
+          "id": "embers",
+          "title": {
+            "en": "Embers",
+            "de": "Gluterhaltung"
+          }
+        },
+        {
+          "id": "end",
+          "title": {
+            "en": "END",
+            "de": "Beendet"
+          }
+        },
+        {
+          "id": "glow",
+          "title": {
+            "en": "Glow",
+            "de": "Glut"
+          }
+        },
+        {
+          "id": "rest",
+          "title": {
+            "en": "Rest",
+            "de": "Ruhephase"
+          }
+        },
+        {
+          "id": "off",
+          "title": {
+            "en": "Off",
+            "de": "Aus"
+          }
+        }
+      ]
+    },
+    "door_open": {
+      "type": "boolean",
+      "title": {
+        "en": "Door open",
+        "de": "Tür offen"
+      },
+      "desc": {
+        "en": "Indicates if the door is open.",
+        "de": "Gibt an, ob die Tür geöffnet ist."
+      },
+      "icon": "/assets/images/door-open.svg",
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "uiValueTemplate": "{{{ value ? 'Door is open' : 'Door is closed' }}}"
+    },
+    "refill_hint": {
+      "type": "boolean",
+      "title": {
+        "en": "Refill Hint",
+        "de": "Nachfüllhinweis"
+      },
+      "desc": {
+        "en": "Indicates if firewood should be refilled.",
+        "de": "Gibt an, ob Holz nachgelegt werden sollte."
+      },
+      "icon": "/assets/images/refill-hint.svg",
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "uiValueTemplate": "{{{ value ? 'Refill Needed' : 'No refill needed' }}}"
+    }
+  }
+}

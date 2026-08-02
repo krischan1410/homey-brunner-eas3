@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 21.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 512 512" width="100%" height="100%" style="enable-background:new 0 0 512 512;" xml:space="preserve">
+<g>
+  <!-- Transparenter Hintergrund für Homey UI Kompatibilität -->
+  <rect width="512" height="512" fill="none" fill-opacity="0" />
+  
+  <!-- Linker Holzscheit -->
+  <path d="M120,380 L360,200 C375,190 395,195 405,210 L415,225 C425,240 420,260 405,270 L165,450 C150,460 130,455 120,440 L110,425 C100,410 105,390 120,380 Z" 
+        fill="none" 
+        stroke="currentColor" 
+        stroke-width="24" 
+        stroke-linecap="round" 
+        stroke-linejoin="round" />
+  <!-- Jahresringe/Struktur linker Scheit -->
+  <path d="M135,400 L150,420 M365,225 L380,245" 
+        fill="none" 
+        stroke="currentColor" 
+        stroke-width="18" 
+        stroke-linecap="round" />
+
+  <!-- Rechter Holzscheit (liegt leicht versetzt darunter/darüber) -->
+  <path d="M392,380 L152,200 C137,190 117,195 107,210 L97,225 C87,240 92,260 107,270 L347,450 C362,460 382,455 392,440 L402,425 C412,410 407,390 392,380 Z" 
+        fill="none" 
+        stroke="currentColor" 
+        stroke-width="24" 
+        stroke-linecap="round" 
+        stroke-linejoin="round" />
+  <!-- Jahresringe/Struktur rechter Scheit -->
+  <path d="M377,400 L362,420 M147,225 L132,245" 
+        fill="none" 
+        stroke="currentColor" 
+        stroke-width="18" 
+        stroke-linecap="round" />
+
+  <!-- Glut-/Hitzelinien (aufsteigend) -->
+  <path d="M190,140 C200,100 230,100 240,60" 
+        fill="none" 
+        stroke="currentColor" 
+        stroke-width="20" 
+        stroke-linecap="round" />
+  <path d="M260,150 C270,110 300,110 310,70" 
+        fill="none" 
+        stroke="currentColor" 
+        stroke-width="20" 
+        stroke-linecap="round" />
+  <path d="M330,170 C340,135 365,135 375,100" 
+        fill="none" 
+        stroke="currentColor" 
+        stroke-width="20" 
+        stroke-linecap="round" />
+</g>
+</svg>

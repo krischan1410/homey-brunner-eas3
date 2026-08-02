@@ -1,0 +1,29 @@
+[
+  {
+    "id": "firmwareVersion",
+    "type": "label",
+    "label": {
+      "en": "Firmware Version",
+      "de": "Firmware-Version"
+    },
+    "value": "<unknown>"
+  },
+  {
+    "id": "ipAddress",
+    "type": "label",
+    "label": {
+      "en": "IP Address",
+      "de": "IP-Adresse"
+    },
+    "value": "<unknown>"
+  },
+  {
+    "id": "stoveType",
+    "type": "label",
+    "label": {
+      "en": "Stove Type",
+      "de": "Heiz-Einsatz"
+    },
+    "value": "<unknown>"
+  }
+]

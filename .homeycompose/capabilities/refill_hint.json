@@ -1,0 +1,16 @@
+{
+  "type": "boolean",
+  "title": {
+    "en": "Refill Hint",
+    "de": "Nachfüllhinweis"
+  },
+  "desc": {
+    "en": "Indicates if firewood should be refilled.",
+    "de": "Gibt an, ob Holz nachgelegt werden sollte."
+  },
+  "icon": "/assets/images/refill-hint.svg",
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "uiValueTemplate": "{{{ value ? 'Refill Needed' : 'No refill needed' }}}"
+}

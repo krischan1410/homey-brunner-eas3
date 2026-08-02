@@ -1,0 +1,16 @@
+{
+  "type": "boolean",
+  "title": {
+    "en": "Door open",
+    "de": "Tür offen"
+  },
+  "desc": {
+    "en": "Indicates if the door is open.",
+    "de": "Gibt an, ob die Tür geöffnet ist."
+  },
+  "icon": "/assets/images/door-open.svg",
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "uiValueTemplate": "{{{ value ? 'Door is open' : 'Door is closed' }}}"
+}

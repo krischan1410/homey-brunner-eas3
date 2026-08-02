@@ -1,0 +1,39 @@
+{
+  "id": "com.brunner.eas3",
+  "version": "0.4.0",
+  "compatibility": ">=12.5.0",
+  "sdk": 3,
+  "runtime": "nodejs",
+  "platforms": [
+    "local"
+  ],
+  "name": {
+    "en": "Brunner EAS3",
+    "de": "Brunner EAS3"
+  },
+  "description": {
+    "en": "Bavarian passion.",
+    "de": "Heizen auf bayerisch."
+  },
+  "category": [
+    "climate"
+  ],
+  "permissions": [],
+  "brandColor": "#ef4e38",
+  "images": {
+    "small": "/assets/images/small.png",
+    "large": "/assets/images/large.png",
+    "xlarge": "/assets/images/xlarge.png"
+  },
+  "author": {
+    "name": "Christian Krone",
+    "email": "christian.krone@me.com"
+  },
+  "contributors": {
+    "developers": [
+      {
+        "name": "Christian Krone"
+      }
+    ]
+  }
+}

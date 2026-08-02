@@ -1,0 +1,21 @@
+{
+  "type": "enum",
+  "uiComponent": "sensor",
+  "title": {
+    "en": "Combustion Phase",
+    "de": "Abbrandphase"
+  },
+  "icon": "/assets/images/burn-off-stage.svg",
+  "getable": true,
+  "setable": false,
+  "values": [
+    { "id": "door_open", "title": { "en": "Door open", "de": "Tür offen" } },
+    { "id": "stage_1", "title": { "en": "Lighting", "de": "Anheizen" } },
+    { "id": "stage_2", "title": { "en": "Burning", "de": "Abbrand" } },
+    { "id": "embers", "title": { "en": "Embers", "de": "Gluterhaltung" } },
+    { "id": "end", "title": { "en": "END", "de": "Beendet" } },
+    { "id": "glow", "title": { "en": "Glow", "de": "Glut" } },
+    { "id": "rest", "title": { "en": "Rest", "de": "Ruhephase" } },
+    { "id": "off", "title": { "en": "Off", "de": "Aus" } }
+  ]
+}

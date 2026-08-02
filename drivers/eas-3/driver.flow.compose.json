@@ -1,0 +1,87 @@
+{
+  "triggers": [
+    {
+      "id": "refill_hint_on",
+      "title": {
+        "en": "Refill hint activated",
+        "de": "Nachfüllhinweis wurde aktiviert"
+      },
+      "highlight": true
+    },
+    {
+      "id": "refill_hint_off",
+      "title": {
+        "en": "Refill hint deactivated",
+        "de": "Nachfüllhinweis wurde deaktiviert"
+      },
+      "highlight": true
+    },
+    {
+      "id": "door_opened",
+      "title": {
+        "en": "Door opened",
+        "de": "Tür wurde geöffnet"
+      }
+    },
+    {
+      "id": "door_closed",
+      "title": {
+        "en": "Door closed",
+        "de": "Tür wurde geschlossen"
+      }
+    },
+    {
+      "id": "burn_off_stage_changed",
+      "title": {
+        "en": "Burn-off stage updated",
+        "de": "Abbrandphase aktualisiert"
+      },
+      "tokens": [
+        {
+          "name": "burn_off_stage",
+          "type": "string",
+          "title": {
+            "en": "Burn-off stage",
+            "de": "Abbrandphase"
+          },
+          "example": {
+            "en": "Off",
+            "de": "Aus"
+          }
+        }
+      ]
+    },
+    {
+      "id": "burn_off_stage_set",
+      "title": {
+        "en": "Burn-off stage set",
+        "de": "Abbrandphase gesetzt"
+      },
+      "titleFormatted": {
+        "en": "Burn-off stage set to [[stages]]",
+        "de": "Abbrandphase gesetzt auf [[stages]]"
+      },
+      "args": [
+        {
+          "title": {
+            "en": "Burn-off stage",
+            "de": "Abbrandphase"
+          },
+          "name": "stages",
+          "type": "multiselect",
+          "conjunction": "or",
+          "values": [
+            { "id": "door_open", "title": { "en": "Door open", "de": "Tür offen" } },
+            { "id": "stage_1", "title": { "en": "Lighting", "de": "Anheizen" } },
+            { "id": "stage_2", "title": { "en": "Burning", "de": "Abbrand" } },
+            { "id": "embers", "title": { "en": "Embers", "de": "Gluterhaltung" } },
+            { "id": "end", "title": { "en": "END", "de": "Beendet" } },
+            { "id": "glow", "title": { "en": "Glow", "de": "Glut" } },
+            { "id": "rest", "title": { "en": "Rest", "de": "Ruhephase" } },
+            { "id": "off", "title": { "en": "Off", "de": "Aus" } }
+          ]
+        }
+      ]
+    }
+  ]
+}

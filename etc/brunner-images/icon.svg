@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 21.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 207 41" width="512" height="512" style="enable-background:new 0 0 512 512;" xml:space="preserve">
+<g>
+  <!-- Transparenter Hintergrund für Homey UI Kompatibilität -->
+  <rect width="512" height="512" fill="none" fill-opacity="0" />
+
+  <g id="Ebene_1">
+    <g>
+      <rect x="146.9" y="2" width="20.2" height="1"></rect>
+      <polygon points="164.3,17 164.3,15.7 157.7,15.7 157.7,15 146.9,15 146.9,17 "></polygon>
+      <rect x="146.9" y="8" width="10.8" height="1"></rect>
+      <rect x="146.9" y="10" width="10.8" height="1"></rect>
+      <rect x="146.9" y="12" width="10.8" height="2"></rect>
+      <polygon points="157.7,7 157.7,6.7 167.2,6.7 167.2,6 146.9,6 146.9,7 "></polygon>
+      <rect x="146.9" y="4" width="20.2" height="1"></rect>
+      <rect x="146.9" y="28" width="10.8" height="3"></rect>
+      <rect x="146.9" y="18" width="17.4" height="2"></rect>
+      <rect x="146.9" y="36" width="20.2" height="4"></rect>
+      <rect x="146.9" width="20.2" height="1"></rect>
+      <rect x="146.9" y="21" width="17.4" height="2"></rect>
+      <rect x="146.9" y="24" width="10.8" height="3"></rect>
+      <rect x="146.9" y="32" width="20.2" height="3"></rect>
+    </g>
+    <g>
+      <path d="M13.5,10c0.1,0.3,0.2,0.6,0.2,1h11.9c0-0.3,0-0.7,0-1H13.5z"></path>
+      <path d="M11.6,8c0.5,0.2,1,0.5,1.4,1h12.5c0-0.3-0.1-0.7-0.2-1H11.6z"></path>
+      <rect x="-0.1" y="8" width="10.5" height="1"></rect>
+      <path d="M25,14c0.2-0.6,0.4-1.3,0.5-2H13.5c-0.2,0.9-0.8,1.6-1.4,2H25z"></path>
+      <path d="M21.9,2H-0.1v1h23C22.6,2.6,22.2,2.3,21.9,2z"></path>
+      <path d="M18.8,0.2C18.3,0.1,17.9,0,17.4,0H-0.1v1h20.5C19.8,0.6,19.2,0.4,18.8,0.2z"></path>
+      <path d="M23.7,4H-0.1v1h24.4C24.1,4.6,23.9,4.3,23.7,4z"></path>
+      <rect x="-0.1" y="10" width="10.5" height="1"></rect>
+      <path d="M24.7,6H-0.1v1h25.2C25,6.7,24.9,6.3,24.7,6z"></path>
+      <path d="M25.6,32H-0.1v3h24.2C24.7,34.2,25.2,33.2,25.6,32z"></path>
+      <path d="M14,28.1c0,0,0.1,1.8-1.1,2.9h12.9c0.1-0.6,0.2-1.3,0.2-2c0,0,0-0.4,0-1L14,28.1C14,28,14,28.1,14,28.1z"></path>
+      <rect x="-0.1" y="28" width="10.5" height="3"></rect>
+      <path d="M23.3,36H-0.1v4h15.2C15.1,40,20.1,39.5,23.3,36z"></path>
+      <path d="M10.4,24.3c0,0,2.8,0,3.5,2.7H26c-0.1-0.9-0.3-1.9-0.8-3H-0.1v3h10.5V24.3z"></path>
+      <path d="M24.5,15H-0.1v2h23.2C23.6,16.4,24.1,15.8,24.5,15z"></path>
+      <path d="M18.9,19.5c0,0,1.4-0.4,3-1.5h-22v2h21C20.3,19.8,19.7,19.6,18.9,19.5z"></path>
+      <path d="M22.9,21h-23v2h24.8C24.3,22.3,23.7,21.6,22.9,21z"></path>
+      <rect x="-0.1" y="12" width="10.5" height="2"></rect>
+    </g>
+    <g>
+      <rect x="26.9" y="32" width="10.8" height="3"></rect>
+      <rect x="26.9" y="24" width="10.8" height="3"></rect>
+      <path d="M39.2,24c0.6,0.5,1.2,1.4,1.9,3h11.2c-0.4-1.1-0.9-2.1-1.5-3H39.2z"></path>
+      <path d="M53.8,32H42.6c0.2,0.9,0.4,1.9,0.6,3h11.1C54.2,34.1,54,33.1,53.8,32z"></path>
+      <path d="M41.5,28c0.3,0.8,0.6,1.8,0.9,3h11.2c-0.2-1-0.5-2-0.9-3H41.5z"></path>
+      <path d="M26.9,3h22.7c-0.3-0.4-0.7-0.7-1-1H26.9V3z"></path>
+      <path d="M47.1,1c-0.7-0.4-1.3-0.6-1.7-0.7C44.8,0.1,44.3,0,43.7,0H26.9v1H47.1z"></path>
+      <rect x="26.9" y="28" width="10.8" height="3"></rect>
+      <path d="M26.9,18v2h21.5c0.6-0.4,1.3-1,2-2H26.9z"></path>
+      <path d="M26.9,23h23.3c-0.6-0.7-1.2-1.4-1.9-2H26.9V23z"></path>
+      <path d="M41.4,12c0,0.8-0.3,1.5-0.6,2h11.4c0.1-0.6,0.2-1.3,0.2-2H41.4z"></path>
+      <path d="M26.9,6v1h24.9c-0.1-0.4-0.2-0.7-0.4-1H26.9z"></path>
+      <rect x="26.9" y="36" width="10.8" height="4"></rect>
+      <path d="M26.9,4v1H51c-0.2-0.4-0.4-0.7-0.6-1H26.9z"></path>
+      <path d="M43.3,36c0.2,1.2,0.4,2.5,0.5,4h10.8c0,0,0-1.6-0.3-4H43.3z"></path>
+      <path d="M40.9,10c0.2,0.3,0.3,0.6,0.4,1h11.2c0-0.3,0-0.7-0.1-1H40.9z"></path>
+      <rect x="26.9" y="12" width="10.8" height="2"></rect>
+      <rect x="26.9" y="10" width="10.8" height="1"></rect>
+      <path d="M26.9,8v1h10.8V8c0,0,1.2,0.2,2.2,1h12.3c-0.1-0.3-0.1-0.7-0.2-1H26.9z"></path>
+      <path d="M39.8,15c-1,0.8-2.1,1-2.1,1v-1H26.9v2h24.2c0.3-0.6,0.6-1.2,0.8-2H39.8z"></path>
+    </g>
+    <g>
+      <rect x="168.9" y="32" width="10.8" height="3"></rect>
+      <rect x="168.9" y="24" width="10.8" height="3"></rect>
+      <path d="M181.2,24c0.6,0.5,1.2,1.4,1.9,3h11.2c-0.4-1.1-0.9-2.1-1.5-3H181.2z"></path>
+      <path d="M195.8,32h-11.2c0.2,0.9,0.4,1.9,0.6,3h11.1C196.2,34.1,196,33.1,195.8,32z"></path>
+      <path d="M183.5,28c0.3,0.8,0.6,1.8,0.9,3h11.2c-0.2-1-0.5-2-0.9-3H183.5z"></path>
+      <path d="M168.9,3h22.7c-0.3-0.4-0.7-0.7-1-1h-21.6V3z"></path>
+      <path d="M189.1,1c-0.7-0.4-1.3-0.6-1.7-0.7c-0.5-0.2-1.1-0.3-1.6-0.3h-16.8v1H189.1z"></path>
+      <rect x="168.9" y="28" width="10.8" height="3"></rect>
+      <path d="M168.9,18v2h21.5c0.6-0.4,1.3-1,2-2H168.9z"></path>
+      <path d="M168.9,23h23.3c-0.6-0.7-1.2-1.4-1.9-2h-21.4V23z"></path>
+      <path d="M183.4,12c0,0.8-0.3,1.5-0.6,2h11.4c0.1-0.6,0.2-1.3,0.2-2H183.4z"></path>
+      <path d="M168.9,6v1h24.9c-0.1-0.4-0.2-0.7-0.4-1H168.9z"></path>
+      <rect x="168.9" y="36" width="10.8" height="4"></rect>
+      <path d="M168.9,4v1H193c-0.2-0.4-0.4-0.7-0.6-1H168.9z"></path>
+      <path d="M185.3,36c0.2,1.2,0.4,2.5,0.5,4h10.8c0,0,0-1.6-0.3-4H185.3z"></path>
+      <path d="M182.9,10c0.2,0.3,0.3,0.6,0.4,1h11.2c0-0.3,0-0.7-0.1-1H182.9z"></path>
+      <rect x="168.9" y="12" width="10.8" height="2"></rect>
+      <rect x="168.9" y="10" width="10.8" height="1"></rect>
+      <path d="M168.9,8v1h10.8V8c0,0,1.2,0.2,2.2,1h12.3c-0.1-0.3-0.1-0.7-0.2-1H168.9z"></path>
+      <path d="M181.8,15c-1,0.8-2.1,1-2.1,1v-1h-10.8v2h24.2c0.3-0.6,0.6-1.2,0.8-2H181.8z"></path>
+    </g>
+    <g>
+      <rect x="84.9" y="24" width="9.9" height="3"></rect>
+      <rect x="84.9" y="21" width="9.9" height="2"></rect>
+      <polygon points="103.1,20 102.3,18 84.9,18 84.9,20 "></polygon>
+      <rect x="84.9" y="28" width="9.9" height="3"></rect>
+      <polygon points="101.9,17 101.1,15 84.9,15 84.9,17 "></polygon>
+      <rect x="84.9" y="32" width="9.9" height="3"></rect>
+      <polygon points="98,7 97.6,6 84.9,6 84.9,7 "></polygon>
+      <polygon points="84.9,2 84.9,3 96.4,3 96.1,2 "></polygon>
+      <polygon points="113.2,32 99.5,32 100.8,35 113.2,35 "></polygon>
+      <polygon points="100.7,14 100,12 84.9,12 84.9,14 "></polygon>
+      <polygon points="97.2,5 96.8,4 84.9,4 84.9,5 "></polygon>
+      <polygon points="98.8,9 98.4,8 84.9,8 84.9,9 "></polygon>
+      <polygon points="99.6,11 99.2,10 84.9,10 84.9,11 "></polygon>
+      <rect x="103.3" width="9.9" height="1"></rect>
+      <rect x="103.3" y="4" width="9.9" height="1"></rect>
+      <rect x="103.3" y="6" width="9.9" height="1"></rect>
+      <rect x="103.3" y="2" width="9.9" height="1"></rect>
+      <rect x="84.9" y="36" width="9.9" height="4"></rect>
+      <polygon points="95.7,1 95.3,0 84.9,0 84.9,1 "></polygon>
+      <polygon points="101.2,36 102.8,40 113.2,40 113.2,36 "></polygon>
+      <rect x="103.3" y="8" width="9.9" height="1"></rect>
+      <polygon points="96.2,24 97.5,27 113.2,27 113.2,24 "></polygon>
+      <polygon points="95,21 95.8,23 113.2,23 113.2,21 "></polygon>
+      <rect x="103.3" y="18" width="9.9" height="2"></rect>
+      <polygon points="97.9,28 99.1,31 113.2,31 113.2,28 "></polygon>
+      <rect x="103.3" y="15" width="9.9" height="2"></rect>
+      <rect x="103.3" y="10" width="9.9" height="1"></rect>
+      <rect x="103.3" y="12" width="9.9" height="2"></rect>
+    </g>
+    <g>
+      <rect x="115.9" y="24" width="9.9" height="3"></rect>
+      <rect x="115.9" y="21" width="9.9" height="2"></rect>
+      <polygon points="134.1,20 133.3,18 115.9,18 115.9,20 "></polygon>
+      <rect x="115.9" y="28" width="9.9" height="3"></rect>
+      <polygon points="132.9,17 132.1,15 115.9,15 115.9,17 "></polygon>
+      <rect x="115.9" y="32" width="9.9" height="3"></rect>
+      <polygon points="129,7 128.6,6 115.9,6 115.9,7 "></polygon>
+      <polygon points="115.9,2 115.9,3 127.4,3 127.1,2 "></polygon>
+      <polygon points="144.2,32 130.5,32 131.8,35 144.2,35 "></polygon>
+      <polygon points="131.7,14 131,12 115.9,12 115.9,14 "></polygon>
+      <polygon points="128.2,5 127.8,4 115.9,4 115.9,5 "></polygon>
+      <polygon points="129.8,9 129.4,8 115.9,8 115.9,9 "></polygon>
+      <polygon points="130.6,11 130.2,10 115.9,10 115.9,11 "></polygon>
+      <rect x="134.3" width="9.9" height="1"></rect>
+      <rect x="134.3" y="4" width="9.9" height="1"></rect>
+      <rect x="134.3" y="6" width="9.9" height="1"></rect>
+      <rect x="134.3" y="2" width="9.9" height="1"></rect>
+      <rect x="115.9" y="36" width="9.9" height="4"></rect>
+      <polygon points="126.7,1 126.3,0 115.9,0 115.9,1 "></polygon>
+      <polygon points="132.2,36 133.8,40 144.2,40 144.2,36 "></polygon>
+      <rect x="134.3" y="8" width="9.9" height="1"></rect>
+      <polygon points="127.2,24 128.5,27 144.2,27 144.2,24 "></polygon>
+      <polygon points="126,21 126.8,23 144.2,23 144.2,21 "></polygon>
+      <rect x="134.3" y="18" width="9.9" height="2"></rect>
+      <polygon points="128.9,28 130.1,31 144.2,31 144.2,28 "></polygon>
+      <rect x="134.3" y="15" width="9.9" height="2"></rect>
+      <rect x="134.3" y="10" width="9.9" height="1"></rect>
+      <rect x="134.3" y="12" width="9.9" height="2"></rect>
+    </g>
+    <g>
+      <rect x="55.9" y="10" transform="matrix(1 -5.248951e-03 5.248951e-03 1 -5.426896e-02 0.3221)" width="10.8" height="1"></rect>
+      <rect x="55.9" y="8" transform="matrix(1 -5.248951e-03 5.248951e-03 1 -4.377113e-02 0.3221)" width="10.8" height="1"></rect>
+      <rect x="55.9" y="6" transform="matrix(1 -5.248951e-03 5.248951e-03 1 -3.327330e-02 0.322)" width="10.8" height="1"></rect>
+      <polygon points="66.8,14 66.8,12 55.9,12 55.9,14 "></polygon>
+      <polygon points="66.8,20 66.8,18 55.9,18 55.9,20 "></polygon>
+      <polygon points="66.8,17 66.8,15 55.9,15 55.9,17 "></polygon>
+      <path d="M55.9,28v0.5c0,0.8,0.1,1.7,0.2,2.5h25.5c0.2-0.8,0.2-1.6,0.2-2.5V28H55.9z"></path>
+      <rect x="70.6" width="11.3" height="1"></rect>
+      <polygon points="66.8,23 66.8,21 55.9,21 55.9,23 "></polygon>
+      <path d="M56.4,32c0.2,0.8,0.4,1.5,0.8,2.3c0.1,0.2,0.2,0.5,0.4,0.7h22.7c0.6-0.9,1-1.9,1.3-3H56.4z"></path>
+      <path d="M58.1,36c1.7,2.6,4.8,5,10.3,5c5.1,0,8.3-1.9,10.3-4c0.3-0.3,0.6-0.7,0.9-1H58.1z"></path>
+      <rect x="55.9" y="2" width="10.8" height="1"></rect>
+      <rect x="55.9" y="4" transform="matrix(1 -5.248951e-03 5.248951e-03 1 -2.277547e-02 0.322)" width="10.8" height="1"></rect>
+      <rect x="70.6" y="6" width="11.3" height="1"></rect>
+      <rect x="70.6" y="10" width="11.3" height="1"></rect>
+      <rect x="70.6" y="8" width="11.3" height="1"></rect>
+      <rect x="70.6" y="4" width="11.3" height="1"></rect>
+      <rect x="55.9" y="0" transform="matrix(1 -5.248951e-03 5.248951e-03 1 -1.779809e-03 0.3218)" width="10.8" height="1"></rect>
+      <path d="M67.1,27c-0.2-0.4-0.3-0.9-0.3-0.9l0-2.1H55.9v3H67.1z"></path>
+      <rect x="70.6" y="2" width="11.3" height="1"></rect>
+      <rect x="70.6" y="21" width="11.3" height="2"></rect>
+      <rect x="70.6" y="12" width="11.3" height="2"></rect>
+      <path d="M70.6,24v2.1c0,0,0,0.4-0.3,0.9h11.6v-3H70.6z"></path>
+      <rect x="70.6" y="15" width="11.3" height="2"></rect>
+      <rect x="70.6" y="18" width="11.3" height="2"></rect>
+    </g>
+    <g>
+      <path d="M204,0c1.7,0,3,1.3,3,3c0,1.7-1.3,3-3,3c-1.7,0-3-1.3-3-3C201,1.3,202.3,0,204,0z M204,5.5c1.3,0,2.4-1.1,2.4-2.5 c0-1.4-1.1-2.5-2.4-2.5c-1.3,0-2.4,1.1-2.4,2.5C201.6,4.4,202.7,5.5,204,5.5z M202.7,1.3h1.3c0.8,0,1.3,0.3,1.3,1 c0,0.6-0.4,0.9-0.9,1l0.9,1.5h-0.6l-0.9-1.4h-0.5v1.4h-0.6V1.3z M203.3,2.8h0.8c0.5,0,0.7-0.2,0.7-0.5c0-0.3-0.3-0.4-0.7-0.4h-0.8 V2.8z"></path>
+    </g>
+  </g>
+</g>
+</svg>

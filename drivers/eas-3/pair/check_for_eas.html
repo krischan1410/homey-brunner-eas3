@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+<body>
+
+  <!-- Customize your title and body text here -->
+  <header class="homey-header">
+    <h1 class="homey-title" data-i18n="pair.loading.title">Setting Up Your Device</h1>
+    <p class="homey-subtitle" data-i18n="pair.loading.body">We are adjusting settings. This takes a moment...</p>
+  </header>
+
+  <!-- This creates the exact same animated spinner used by the system -->
+  <div class="homey-spinner"></div>
+
+  <script>
+    function onHomeyReady(Homey) {
+      // Signals to Homey that the HTML has loaded successfully
+      Homey.ready();
+      
+      // Optional: Listen for the backend driver to tell it to move on
+      Homey.on('done', function() {
+          Homey.nextView();
+      });
+    }
+  </script>
+</body>
+</html>

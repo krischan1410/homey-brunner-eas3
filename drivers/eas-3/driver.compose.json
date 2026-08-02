@@ -1,0 +1,45 @@
+{
+  "name": {
+    "en": "EAS 3 Combustion Control",
+    "de": "EAS 3 Abbrandsteuerung"
+  },
+  "class": "sensor",
+  "capabilities": [
+    "measure_temperature",
+    "refill_hint",
+    "burn_off_stage",
+    "door_open"
+  ],
+  "capabilityOptions": {
+    "measure_temperature": {
+      "min": 0,
+      "max": 1100,
+      "decimals": 0
+    }
+  },
+  "platforms": [
+    "local"
+  ],
+  "connectivity": [
+    "lan"
+  ],
+  "images": {
+    "small": "/drivers/eas-3/assets/images/small.png",
+    "large": "/drivers/eas-3/assets/images/large.png",
+    "xlarge": "/drivers/eas-3/assets/images/xlarge.png"
+  },
+  "pair": [
+    {
+      "id": "list_devices",
+      "template": "list_devices",
+      "navigation": {
+        "next": "add_devices"
+      }
+    },
+    {
+      "id": "add_devices",
+      "template": "add_devices"
+    }
+  ],
+  "energy": {}
+}

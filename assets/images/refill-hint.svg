@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 21.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 512 512" width="100%" height="100%" style="enable-background:new 0 0 512 512;" xml:space="preserve">
+<g>
+  <!-- Transparenter Hintergrund für Homey UI Kompatibilität -->
+  <rect width="512" height="512" fill="none" fill-opacity="0" />
+
+    <g fill="none" stroke="#000000" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+   
+    <!-- Outer Rounded Sensor Frame (Brunner Display Style) -->
+    <rect x="96" y="96" width="320" height="320" rx="28" stroke-width="24" />
+    
+    <!-- Centralized Warning Triangle Sign -->
+    <!-- Scaled larger and perfectly centered inside the 350px safe zone -->
+    <path d="M 256 150 L 345 315 L 167 315 Z" stroke-width="22" />
+    
+    <!-- Exclamation Point: Top Bar -->
+    <path d="M 256 210 L 256 250" stroke-width="18" />
+    
+    <!-- Exclamation Point: Bottom Dot -->
+    <circle cx="256" cy="285" r="3" fill="#000000" stroke-width="14" />
+
+  </g>
+
+</g>
+</svg>
