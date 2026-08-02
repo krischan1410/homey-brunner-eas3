@@ -1,6 +1,6 @@
 {
   "id": "com.brunner.eas3",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "compatibility": ">=12.5.0",
   "sdk": 3,
   "runtime": "nodejs",
